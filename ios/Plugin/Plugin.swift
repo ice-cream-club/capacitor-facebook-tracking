@@ -7,7 +7,17 @@ import FBSDKLoginKit
  * here: https://capacitor.ionicframework.com/docs/plugins/ios
  */
 @objc(FacebookTracking)
-public class FacebookTracking: CAPPlugin {
+public class FacebookTracking: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "FacebookTrackingPlugin"
+    public let jsName = "FacebookTracking"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "initialize", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "logEvent", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setAutoLogAppEventsEnabled", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setAdvertiserTrackingEnabled", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setAdvertiserIDCollectionEnabled", returnType: CAPPluginReturnPromise)
+    ]
+
 
     override public func load() {
     }

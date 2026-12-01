@@ -14,7 +14,8 @@
     "android/build.gradle",
     "dist/",
     "ios/Plugin/",
-    "CapacitorFacebookTracking.podspec"
+    "CapacitorFacebookTracking.podspec",
+    "Package.swift"
   ],
   "author": "Ice Cream Club",
   "license": "MIT",
